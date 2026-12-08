@@ -1,0 +1,44 @@
+name: cleanup-bloat-once
+
+# 一次性瘦身：删除对 TVBox 配置无用途的二进制/媒体/备份，跑完即可删除本文件
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Drop unused binaries, media and backups
+        run: |
+          set -x
+          echo "== 1. 备份文件 =="
+          find . -path ./.git -prune -o -name "*.bak_*" -type f -print -delete
+          echo "== 2. 视频素材 =="
+          find . -path ./.git -prune -o \( -name "*.mp4" -o -name "*.MP4" -o -name "*.MOV" -o -name "*.mkv" \) -type f -print -delete
+          echo "== 3. 多平台二进制（保留 tgsearch / tgsou-linux，它们被 js 引用）=="
+          for d in nf/lib zhenxin/zhenxin/lib zhenxin/pg/lib tvurl/lib cl/lib; do
+            find "$d" -type f ! -name "*.*" -size +1M -print 2>/dev/null \
+              | grep -vE "tgsou-linux|tgsearch" | xargs -r rm -f
+          done
+          echo "== 4. 未被引用的 ffmpeg / ocr 压缩包 =="
+          find . -path ./.git -prune -o \( -name "ffmpeg.dyn.tar.xz" -o -name "ocrdddd.tar.xz" \) -type f -print -delete
+          echo "== 5. 中间克隆目录 =="
+          rm -rf upstreams
+          echo "== 6. ouyang 只留 api.json 与它唯一引用的 jar/XYQ.jar =="
+          find ouyang -type f ! -name "api.json" ! -path "ouyang/jar/XYQ.jar" -print -delete
+          find ouyang -type d -empty -delete
+
+      - name: Commit and push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A
+          echo '--- 变更规模 ---'
+          git diff --cached --stat | tail -5
+          git commit -m "chore: drop unused binaries, media, backups and ouyang clutter" || echo "nothing to commit"
+          git push
