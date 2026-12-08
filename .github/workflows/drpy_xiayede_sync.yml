@@ -1,0 +1,51 @@
+name: drpy-xiayede-sync
+on:
+  schedule:
+    - cron: "10 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 拉取上游并更新 drpy-xiayede/
+        run: |
+          rm -rf drpy-xiayede
+          curl -L --max-time 300 -o /tmp/up.zip \
+            "https://gitee.com/xiayede/drpy/repository/archive/master.zip"
+          unzip -o -q /tmp/up.zip -d /tmp/up_x
+          mv /tmp/up_x/* drpy-xiayede
+          rm -rf /tmp/up_x /tmp/up.zip
+
+      - name: 有变化则提交（并发安全）
+        run: |
+          git config user.name "zhouyu86-bot"
+          git config user.email "863904696@qq.com"
+          git add drpy-xiayede
+          if git diff --cached --quiet; then
+            echo "无变化"
+          else
+            git commit -m "sync drpy-xiayede (xiayede/drpy) $(date -u +%Y%m%d%H%M)"
+            for i in 1 2 3; do
+              git pull --rebase origin main || true
+              if git push; then
+                echo "push 成功 (attempt $i)"
+                break
+              fi
+              echo "push 冲突重试 (attempt $i)"
+              sleep 10
+            done
+          fi
+
+      - name: 失败通知邮箱
+        if: failure()
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: 863904696@qq.com
+        run: python3 .github/scripts/notify_failure.py

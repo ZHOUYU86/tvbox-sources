@@ -9,3 +9,6 @@ __pycache__/
 *.tmp
 *.log
 .wrangler/cache/
+
+# 上游原始克隆中间备份（快照目录已是剥离 .git/视频后的副本，不重复入库）
+upstreams/
