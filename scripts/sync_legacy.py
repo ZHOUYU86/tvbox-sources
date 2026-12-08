@@ -351,7 +351,7 @@ def sync_pg():
         except Exception as e:
             print(f"[pg] js 失败 {f}: {e}")
     # 5. spider 改相对路径并写实测 md5
-    txt = re.sub(r'"spider"\s*:\s*"[^"]*"', f'"./pg.jar;md5;{md5}"', txt, count=1)
+    txt = re.sub(r'"spider"\s*:\s*"[^"]*"', f'"spider": "./pg.jar;md5;{md5}"', txt, count=1)
     replace_file(txt, "pg/pg.json")
     print(f"[pg] OK (lib/js 共 {n} 个, jar md5={md5})")
 
@@ -374,7 +374,7 @@ def sync_aowu():
 
 def sync_wmz():
     """WMC: 完整拉取配置+专属jar"""
-    txt = dl_text("https://8815.kstore.vip/tvbox/wmz")
+    txt = dl_text("https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json")
     replace_file(txt, "wmz/wmz.json")
     m = re.search(r'"spider"\s*:\s*"([^"]*)"', txt)
     if m:
@@ -443,7 +443,7 @@ def sync_ok():
     jarpath = "ok/fty.jar"
     md5 = hashlib.md5(open(jarpath, "rb").read()).hexdigest()
     # 1) 已是标准 "spider": 格式则只更新 md5
-    txt = re.sub(r'"spider"\s*:\s*"[^"]*"', f'"./fty.jar;md5;{md5}"', txt, count=1)
+    txt = re.sub(r'"spider"\s*:\s*"[^"]*"', f'"spider": "./fty.jar;md5;{md5}"', txt, count=1)
     # 2) 上游裸字符串格式 { "./fty.jar;md5;XXX", ... } -> 标准 {"spider":"./fty.jar;md5;XXX", ...}
     txt = re.sub(r'(?m)^(\s*)"\./%s;md5;[^"]*"\s*,?\s*$' % re.escape("fty.jar"),
                  lambda m: m.group(1) + f'"spider":"./fty.jar;md5;{md5}",', txt, count=1)

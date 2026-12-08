@@ -5,7 +5,7 @@
 文本级提取 KEEP 字段原始片段拼接，绝不用 json.dump 重排；先剥 // 注释行。"""
 import json, re, sys
 
-KEEP = {"spider", "sites", "lives", "wallpaper", "logo"}
+KEEP = {"spider", "sites", "lives", "parses", "wallpaper", "logo"}
 
 
 def top_fields(text):
