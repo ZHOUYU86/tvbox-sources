@@ -12,3 +12,23 @@ __pycache__/
 
 # 上游原始克隆中间备份（快照目录已是剥离 .git/视频后的副本，不重复入库）
 upstreams/
+
+# 一次性瘦身（2026-12-08）：以下文件对 TVBox 配置无用途，同步脚本重新下载也不入库
+*.bak_*
+*.bak_fongmi
+*.mp4
+*.MP4
+*.MOV
+*.mkv
+**/lib/*-arm64
+**/lib/*-armV7
+**/lib/*-linux
+**/lib/*-x86
+**/lib/alist-*
+**/lib/filebrowser-*
+**/lib/goProxy_*
+**/lib/tgsou-arm*
+**/lib/tgsou-go-*
+**/lib/ffmpeg.dyn.tar.xz
+**/lib/ocrdddd.tar.xz
+!**/lib/tgsou-linux
