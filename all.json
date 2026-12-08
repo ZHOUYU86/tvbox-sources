@@ -67,6 +67,26 @@
     {
       "name": "📺moyu接口",
       "url": "https://zhouyu86-bh1.pages.dev/moyu.json"
+    },
+    {
+      "name": "📺心魔接口",
+      "url": "https://zhouyu86-bh1.pages.dev/xinmo/yw.json"
+    },
+    {
+      "name": "📺健康家用接口",
+      "url": "https://zhouyu86-bh1.pages.dev/jiankang/tvbox1.json"
+    },
+    {
+      "name": "📺小盒子接口",
+      "url": "https://zhouyu86-bh1.pages.dev/xiaohezi/xhz.json"
+    },
+    {
+      "name": "📺夏夏影视接口",
+      "url": "https://zhouyu86-bh1.pages.dev/xiaxia/qk4k.json"
+    },
+    {
+      "name": "📺创享影视接口",
+      "url": "https://zhouyu86-bh1.pages.dev/chuangxiang/cx.json"
     }
   ]
 }
