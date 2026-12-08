@@ -15,23 +15,66 @@ jobs:
 
       - name: Drop unused binaries, media and backups
         run: |
-          set -x
-          echo "== 1. 备份文件 =="
-          find . -path ./.git -prune -o -name "*.bak_*" -type f -print -delete
-          echo "== 2. 视频素材 =="
-          find . -path ./.git -prune -o \( -name "*.mp4" -o -name "*.MP4" -o -name "*.MOV" -o -name "*.mkv" \) -type f -print -delete
-          echo "== 3. 多平台二进制（保留 tgsearch / tgsou-linux，它们被 js 引用）=="
-          for d in nf/lib zhenxin/zhenxin/lib zhenxin/pg/lib tvurl/lib cl/lib; do
-            find "$d" -type f ! -name "*.*" -size +1M -print 2>/dev/null \
-              | grep -vE "tgsou-linux|tgsearch" | xargs -r rm -f
-          done
-          echo "== 4. 未被引用的 ffmpeg / ocr 压缩包 =="
-          find . -path ./.git -prune -o \( -name "ffmpeg.dyn.tar.xz" -o -name "ocrdddd.tar.xz" \) -type f -print -delete
-          echo "== 5. 中间克隆目录 =="
-          rm -rf upstreams
-          echo "== 6. ouyang 只留 api.json 与它唯一引用的 jar/XYQ.jar =="
-          find ouyang -type f ! -name "api.json" ! -path "ouyang/jar/XYQ.jar" -print -delete
-          find ouyang -type d -empty -delete
+          python3 - <<'PY'
+          import os, shutil
+
+          KEEP = {"nf/lib/tgsou-linux", "tvurl/lib/tgsearch"}
+          LIBS = ("nf/lib/", "zhenxin/zhenxin/lib/", "zhenxin/pg/lib/", "tvurl/lib/", "cl/lib/")
+          removed = 0
+          freed = 0
+
+          def rm(p):
+              global removed, freed
+              try:
+                  s = os.path.getsize(p)
+              except OSError:
+                  s = 0
+              try:
+                  os.remove(p)
+              except OSError as e:
+                  print("SKIP", p, e)
+                  return
+              removed += 1
+              freed += s
+              print("DEL", p)
+
+          for dp, dn, fn in os.walk("."):
+              if "/.git" in dp or dp.startswith("./upstreams"):
+                  continue
+              for f in fn:
+                  p = os.path.relpath(os.path.join(dp, f), ".").replace(os.sep, "/")
+                  low = f.lower()
+                  if ".bak_" in f:
+                      rm(p); continue
+                  if low.endswith((".mp4", ".mov", ".mkv")):
+                      rm(p); continue
+                  if f in ("ffmpeg.dyn.tar.xz", "ocrdddd.tar.xz"):
+                      rm(p); continue
+                  if any(p.startswith(d) for d in LIBS) and "." not in f and p not in KEEP:
+                      try:
+                          sz = os.path.getsize(p)
+                      except OSError:
+                          sz = 0
+                      if sz > 1048576:
+                          rm(p); continue
+
+          if os.path.isdir("upstreams"):
+              nm = sum(len(f) for _, _, f in os.walk("upstreams"))
+              shutil.rmtree("upstreams", ignore_errors=True)
+              print("RMDIR upstreams", nm, "files")
+
+          for dp, dn, fn in os.walk("ouyang"):
+              for f in fn:
+                  p = os.path.join(dp, f).replace(os.sep, "/")
+                  if p in ("ouyang/api.json", "ouyang/jar/XYQ.jar"):
+                      continue
+                  rm(p)
+          for dp, dn, fn in os.walk("ouyang", topdown=False):
+              if dp != "ouyang" and not os.listdir(dp):
+                  os.rmdir(dp)
+
+          print(f"TOTAL removed={removed} freed={freed/1048576:.1f}MB")
+          PY
 
       - name: Commit and push
         run: |
