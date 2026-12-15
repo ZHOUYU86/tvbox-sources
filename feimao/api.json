@@ -1,1 +1,573 @@
-24236477753033687a31756e6f33622324c84248ab91604c63de25a5307b54d477f4bbafe68978b49d197cd19c89773353a1a286b8894f02896549d1bc752a5305ae98f38d0df935c1be03b5efc54a4d43e6b7f0b5f07827a27dc5a176b116f4eebd083185d770159192354e8c52262027200992e39cdf626a67bfe4fb323ca6512308a51e0d2da7bc11d8286edf34f54007695c49ff62bac297a936576c5fc36ac0e4587356f58d03ef0ac3c4c8627db56d7d77865355e4ecc5e762c9c828b8dbe6403344e94ed883f541c62fc6c990b2e952069d9197cf369d09751e7600549d965d0752f5c1e28c224cd68323c94deeb61e482b9571085811ea8c5cd1cb6335ab55ab17c495c4206ffb5fb7b19a9e982f81102473c67d01dfe8658dcbe64533b66426be69af955182f1f00b3949eeac3d090af803d2b212b562c4f95cdbbdc4dc0ce6b668efae26da7a142785aa14607bce2697c5dbd806255f832ae4082fe6b947a312280228c82456ee0bda32314176f3bebd6ca49a8493fbc1caa9ff49fc4b591f0da2d195a2b95e5c1d69c1da611a01633683f2628f90421aae67c403ebfa4cad222eb01ae9173cc27154d712117322ae5798ec50897453620a798956fb9a926b108cd8cf2ade4c1051334fb32ddd7cd6c4fb32a40e61a5bc2c31c00ed3a3ebd766e7782901bea99f353e02e20328b08adbe0cf61d60af63d3ea33744bc9a5578d86b2f11fc1a3e1f8a743e7fb587162485b3f1eda52875c4c84c87c2b771f8780c3423f3c412d167cfc94fa1a63c8895514ae41c0e19935203d575f5d3f85610d4faf998ab36453e0ce01fa5ff29886c5cb3f1fdbd0870b9fc0f713813232bb23732fc983dd4d60a16d4a96d9c588caf382392d91f1340db9305415cd2647230b403d132b6d2a81b755d4ad82e425f1364dbca318f4982c4808ffeb8a5710fa0728f05f7e485f025f98f8c7376eb6b47ad2b875e092e6a3cd8d30802e55f09f0c5f4b4d296a85035cf6f5e7503ccc0bcdd61affe67d11472911c1fba9c3e1b956b2d1b97195fd12d9b2292f3d8d3bd51a4e355406072814045a7aa3026da8248117da0f72854ebf7fe6b4564de6a58decd05b082a7233c9771e352641192905136bb377cbd979baf8e5e603f0c3405b612422658e424fa4e5ba8011ec766281b11086910be5da84d2f00698712e3c8c87cf2ece08e240dad663e832defc9046368b14456f3ac33fcdce7721976e789251c1de3ec02c53a415122923f2e8a46f3139553724633070be7e2c233e0559cd1045b0e01b7d640659ec103afd0e231cb288f2ec684c6f7a5ae3b3b0666e6cb9b061730f3733667e794dfd5079db4161eb18152ab836cc9c3c810ead540e95294d7c08bd26a525cca6283eb36477451fda34d8d34896eeb84e2401270c25156525eb0f965be473d160b13749b0a6e7ba33aa95f48a519d5824dd7bc83e7fb8abd99aa567197d0bc7920b0dd1a2616b654a994e8dd2792c5180e9c44fceeae045ab23c649e5e1629775094d345d9f486aa148b7b14c0cc7b89304406fac4324c4f9adfde3c661005924a76999a73f1516dc9f30d017aade83b75b6ef86153c94f16c31641d135743d139f9381de548364a7187b04ad6ba7619cc15731c7bbc6d2d03312922786cef2036574d23a2a478f835567b4d22c860a45b7c3b1a354167bb21351a361c0c69136500cff1999bc9326169ab55da8ee069a8a233c34f2a2ba365ff143d95c38dfdfd390a402f698711f8f880c74586b75c094b7891862bef8b82dc3b31cef60841c1b82b2d4cf3c6213d1f8497f34af152dac8e1f80b7285522c9f4f4738279ffd494b9b65500a2bba5fd41b1d823b4a29fbe5e0289e692b8d2ed3556a06487898775f7de186ac941148383ae99e4f3fe25546991f8eb633664b5a9f83aa7ddf507a637e8c36f2284531a9a10e5e69fd03ab1446521c89820e488f7c4d337734b439a05461db94af6c4dea28800a9cc18b4c53b9c5772db6f24632b08e151dbf8ec6a91af3046dc4e95e765428228d855792004f9c56a525998c8f54fd49594765bf12b315fd0008665c4bfebfed5310fae37738c338d7d46899d7c9ef01c322bfab30da71caa2e9e70b926d745a66d2ad9246d167032116b2ed7b96aef0281d2b773dff7bb7129e25f5569aa5fd37521620dbc434f685c26b3dfbd4661998d84e86386832bfd35a49389bb313143531f83a37fa5065cc0974027276274d2a19cd820894bd19aa8f4ddc23627001331c3a24d0d44acc8e6063bdcd671fbce34a542a903e5ee87601beec21bf82417cba802983af9bd1d6872d2f8d0a581d25b81556ab670a69216c9b6966a020a8d60e955b69c01d9dc4d8e0a461cc6c6c894bd1b2f23049e1a07ab14488b2a00b880e4780774c26882d3d8810cac18be785a73387bc62bc8c53c4ec662749eac5c51d672f578c70dba9c4f9711eb055e75e14bc1f766ef90b50c5be799bb17b87c826827236f41d873ea20cf08bd3d1a35750dec07b10ad862a9f59b5c2a90d6664df486ed1ba7ace68e8c80ba9663ce43568736e660ab13911cd7391931deea3a94562d54db91f0cefdca4d3edfa5516892f3dde43483d9ef4c1709490a4d090d7b361377e4aebdd90579d39a00a8e82cb2abf8815c3657d5c79718905348337ddeacda0c4f5c10812468b76257fbd6a6cfa8546bcd7854dc09449fbba808178cf5769674eabe5fddd7ebd5f50b7d3f05fdef2597aa1097e05ce72995756b8a1d80a26afc7d2514007a0ce5eaad1a9d8546318efefce94fef420e4911d599934c73a3fd315ce0af8949a3dd6b821f560a9498e6f1c621082aec436d65fa845fb2482d2105e6a1e8f66cbf2f5117314096c298ca84716ce028b00ab9afb45283f95a03b85360d7f9359a2d165ed2c82b111a414fb297b87e1408f342d0479ac8633f4d3b037177ffec1c506c99c08fa583978ec3729dfb8a7ef7bca013d00eaa328945c36c4e4b24d3afecd06edfc5ca9aa94b87f40895c5f7fc5966546df5ef80b1ad007ec6033536df7c9073fb43e001353843ca8a6362d3ccbe843ed6a63d85057bb95859a04992941e3f08f6da71f39a317a16a26fce990051bca1b1a32adf1d54b8c4f2c72b62cecee45666acb1bfa6737a537b317f844bff671e9543d2b049de00c8272194fd8482c10aee5d0d121e6361838615f96fd0731fc0bd6d367196c8c6759e943ae4cdff66a2246838e2810e557a744cdf9f9b5f4b2820424de09f2d43dfc148cd90d857dd0763004a92971172c8c44688482d4cd6a36cff3aef74d0f444d2ac7e1be6eca3005d968bc75e1d826649e420a0c9b8fdb64f89c3d6400404dbb2b761ab6db8bb9487eace347126c6865b74097a7918d46702d57902106cf6820cf766dfa4e3f6e08967515bd774f2f0bca7af38284a44f1c1aaaf19bcd6a3c2c93dac17d37adf910d317455772af789e0aad56cb679def19dcee3b2c222db4782f02682d2ee0a6cda232ae02b2366f0355cb9eea41b7b287fe0bac1ab4967fb10e4ec314cc578a846ee5111b8f561b81542e8b75e35c84be3b9d30a4584fa61c4dee0e1049b7a887cc6170d99577064d47999647ea89b45419861413a137d56b5c2c727a8bbaba1f1e799b75716260d5e55f3a674c1cfad7d79596e47311b8f6d828afd1ae5a7480beb660d88831d9b7de875843af8e2140acf59b6dd7a0bb88e92c296534fa84e5b2ed0179f80c5c27e51b220b45ed687d2e70443884f7becc40f3bcbf938eeb87270c06a2cddd125bd1e8bbd2e2d0258c29dff96c6c47f0123704e278650a2edf54712f0bcb33b0dfb4df014d44913b06906f293e99770facf0c4f4c32dea9e5bb3a3d572f25971dea257bf0c0e2efba59ac045e88133c142a349361cab1c8d20f633a753028e99790d311fc6a50e07ed9c0c5f7df36abc7896a6ce0d74cf2512135497333e241204b96df303fa68b49e31b1c96ff4deca997625674d0de5b006ed3d0d11e8c360df503208424761d89cadf8d839ff8c00b129b06f38026c90598699e76a12625a5527cbd6c9cf6a1c331c171b4edac878dae239d4bacbe178918573c0508efd6300c3535bec6aeadf83ba0be105ba4b3f4778db2a65977d6f23783303bdaa442097daeeaefca369ad577d6c10e4908b33e9c0cf63ef7f384f5643ebdfc9ca30d4f76267a3d2a5775c660a149b6a04ef9981a4779bb882ec95a44fa9a85eedbc35781a0568815ca1fe2c70ebfd0f8c783a65281089190fd47ba76b4509e0cb531159217976e1eded1b81f6f3462ec27e136115c5508ef5cdb2aa7f55aec1c10ea0aff5cf6d33f0cc287c2a20523330f6929957974b1a31cbc37a2b1e1aa4dce849a35c0dae99fd21ffac7a4aac35a59a1d85b8db470c3c2e07e8653fad600c36e519f9b11b4d4b2c5c1d6cdc3128f1877c6e0ff8b9b5f1d1921beec431f5f15252e4d80161b627f469c7b20c60e0e7bebd4e9fc111a81724b96ef70d1fc8ad93e331f2a3bfe9b008801e824c71cdfdb0d4627927af4e406009d92e95af97964ae8b12bcc9d91ac841abaadb89ab1da78a3845c4acaefe9da1cf008a4309638b5c49dffe2f8009160e6706914d53a411bd89ae9d73763b1464ddeb04c5141da4eba468210ef2b6a8049055e756d2c47dbacb24a54ff5ac1a3b2e1439ea439c041eb3d57d9b89a3660679ea4fa7876eae296c9a5211bb32ba55ba1e402f71676881907b3be4dca2d8097bb7328dda0dc6b280bd63b210367861e60199cbaf29cf1a039d6dde145bf6049cb0f377b4fb54cdf6d35ee9c7e1e5dcd5cf53ffe22f6767d9221638941745952430eaa39e3bd694f1a5bacb833368c5d1e1c20c90b286023d93991135e54e58db9171efcf2817faee286c5d67d1d7a08edf71c24559ce575a907a5437405d42f5264488682b0631bb7e23b903e67fd09e4c86087914c3bac5346edc42227b0c6fe926e3b7362f3340fe52b365bb809d86893dec09845743d53dc76e5f419b083769b4c1cf4404020f6194acb4910cfdde151533af7b8aad7847897e12186afe8a086e155fc0af5ef541d0efeadf6c184c2e9dfd61f182cc615c076cf17efe4ea658fe3e4c88ff5fb102e458dc17327cbf5a7c8f13547fae857d62802b88836ba2c5f324a8dd4de84a96c6df8dad0faafae114e6fab6e690f8c665e784be70091b17db830f3503163b5961c612157cafabaf31e4e20965f4050122051ff0eecb269309fb609fb0dde335b4d5593a988871d9114e93185ffa24b58a4b8e76a154ffe5b424a90bd1df23e384e12192f9e24505f382eaaeaf243fbbc4379a4413dc1293e12ad60e0a478b2149d56bf8ad7fa53cabd7b2a0ecf9eebb02eaa550376638e3d72475f6856a52db4057e110f3d83083e669cd08b454636c5ddbafbb3da402e283fe679ec77c02f2eada0b7c8a0cca7747560aecb2dc417473dfbdb6d32a3d20565df1731d91d98f13a810847261515d68842e6b51dc412db883a9143f16f1e9ceab89759a49bc0701179eb66002850aa337c2a87320a1f2e05e9cd53970400c7c486f5869e2261ef49c0cfe21a78dc75120da2eedaa6e2affcd0f37c9a6eac08665ac77153f3be96439dc920e0815bd84d17f23148078bae07b721dd5dde951113419ddc45a2e52cbd7c9cc5f058cbc169ba12bc10c5cafe6155fe671aeb9ca3cfc8d3725e1cfa7e1b39e3e7167d3a89d70e9952a3d69dc3770ce1b95708ff77a8c14d42207ef8cf9f7d26cab63b9630222ad62686a040bf6276e13567d0de60a2fc83b0d3af182ca530d4569c0b54c8ac297d9d0ae0c63d041afad97a7ab5e59dfce0deae62e8eb1be92229aede8f44fcfa667daa59562d02d2865b60d841071568137d5e016d2b96910543e34496c7c770eba59a4b7d2a026499ff0be2073ac8edcf0062697357eb09a6dd2c46f10b135df7b8ecc2fbdeeb1140ce763dcfd3d3af639d3a91be7faad5fcae45618116b3b9d196b90c5ef0260469dd79294ac569bbd44f677df93f438a9e0938c0970cb007db438a9c32941e7b9184f51741f0ebaa03222db52f5642c577dbb575b1c014d5fbcb24d4f25575a2e69cf969d62493e72cbc86c30a8b21a8bb73360c9a643f2e659db9a26fe786ac626cc2cee829445e35a895ebbb588674f3b312b434f8f821745b137b6e3222f8d59c6e8901ab2df5e7d3563568f9e930fd2ebe0d7e12252e802540866190d35dc63526d289c09b480a3ddb67d0fef5aca013dd38b88a3d276e1494074c0a19eb4ed0a32823da917631ad2cad10653fef4e80bbf3fdf819b6adbb06065eae7c4268f437ce060a959a6a74847d3c13cb20aad6036725cd16b49a3c69c425cc51948d51aa536d6b85c662704daf9335bceabc175439d3b3ed3f6499db144dd6b6d8e90c6d2c909690b79d2a06427e555eaeb5e593e877b04321ad9909d8010f37a9f32a7eb154f780eb751d53f5a79566a9db89693d23c203a1931ba8c5183e53b6de7a96984a251f095828fb2ee726a31360fe6eaf31673af511793033e53332381a17e815b0a8db387897202c765021c02bd90200c0223d039aa89cc84befaa4e829a50f7f45f033557e6849095a80b59876a4d43fc92ebf3531ece761a68070d3b5d66162cdb94664aecc605544663df595566973c33b504be1f82bc99542537618769f48beb9d92dec63602de39fe04b1757b0746549c65c99843543964f52d03067cf08e1c48258a8ca259094c61d3b6545acdf9daebab22efd29d6f825eec44a1eb3d8c228dc0891a6568523397bbf944c647764f8156b7b9669996a5d2f1fa68f04c1524fe3da76b86f3a8b576744d2becff873dee5499f0275f9345604af0a35338ac1cc70cb45660a057012fd286fb78a45a61d9a0f4c13ff498961a41b9950f3a5220c41c16a7634c4f9d6d24dbd396e673c123915be61735ccb41688ea1107d7ffc674292cd6855d688573403ade55ad8aee41bbae1ae7a14f4dad4226e67f43e0e67e1fc71e634879ea7b305071078fbd25349e961796426d495c4a8b43b2300d9dfb32f1bae8fbabdf8fd977640d437e832def09b16bb011b7e63c578c247b2be81babc3fe1d044f7cb208431c501d8934a20033688618099737df4dbcb7a54331282869ab89b011f5cea47401cc7ea9c33d87a6a24e34129ba183c2ac5115609d07852a1dddee73121aca22345f58b6127bcc0c71eaf3e308787eba8eb65611836503ea00f671f982d92bc50cede5554d788ba30bda526220f818aa6733e2496c652f6bb385775a921555943df1abc9cc8bc8e280f15cd9c043b88a804420fa922241fe35e6cba849e1db3bf8fdad1ef54c7114f6f19e1c40900e54f4cdf38046ce5b6f9b2aaf13f45e50d6b66cc7628c326a8a9415fe045269c2cd7818df8f01968e61c5480138808dff0dbcc43b27e57c2a2ddbfca77760a364e0742780b629820060fd1c313244b52cb58c7b39e8480dec1651b543f04bf610b0e40e288d5bf5d494916f11c7075569610b7986acb3f75b01b8f1e76c58efea3e454b266d7a944ac4b77f317b76a291e304e00ac00e7fc44db41a3e154a1dc2a01f823912e2d5622a440b76728dc8824d49408b2b7a0df66b7a62d17d8e01388b5ee16ad2ca06ad8d570b9dbe0daf63dcc9a2758d73bb0a2a21fbe33d5f3b0d62acc0b2f115fac70f6a0c1432fbca0931538931dedf5de1e6e72ba607a8a6affa595c41e9f41f0249ececb9150da2982412029f4ea0b9644e1c1800cfc81b263d65a64ebb2049da1651f80c77a35bf0966f8512cb07a779e4e3275b05c011603d280612b6ff0e067bc41544160efcec58ed03f42908fc830f7150f0a4690470c2269b790a37bec0fff849e1aa44158b057ce6b27f7577137be829dc5e0039768c19b54bd337fa747ac1cf545b413069a46eca6972659436ddf9c0785e2e7f6bf83f1122832731ad415357c7b31436c7ab8bc485e3af5d38f7ff822a80d8ed52ae888dc262ab1d0f943da71c92de395cbd342ec944bcc29fbf186d60a80aec599d700f6998f7020d67508aa16af2fcb68226a247513a3d1454817ce2e8c057b23fcdc89dbde05220efa9a12510105a088f5726528f6acae7ad36d802627cf5c71a10267a69062a033e6b6f011f93acc8433a350738cf0ea78410e18c09694fb9412a6e94da4594c376c8d97ae40948dadb13d0c3cbbfbc951c5ce88f35564a1c08db501b0777a660cd5d2bd535eea9f9d367501b8bd7a9254b376a7ce9c1f0c4dd5f122d81062d3635d37a45caee08418a24e594fe49ac5ca20c4581b428656d819ae029f8456e3d42d47b58491b36ba7c99108ae72f5bbf07e395d2b3a0a98116405f4160606d3267210b0f0b27cf119795cc8d7b9162898979ff6fc203fc585d02fe9c2065973feed8b1f7223f5437ace32c8af13fe635a1a3105b0e4de9481f38f238a009b8cd15c579e76a5371dc789cb561028549c2285bd41db92ee0f6980c41a4436cb84176f73aa67d7af44a5cbaaa90be4d33e2405f1df52554a06219abf89cd5f1e430f5f72f651d2c339c854c74bdebd82228ff11ad3bf9cd2c43ff36d7504e44b1f2939d4c0022b002e992b779f4cf5752e7fabb0d3dc4492bf2438861ecff47bdc47a658f92f5fdafb7a11d87ecf34f0476aa12f50a15511c37c1bccd78bff5827510ffd6fc444e00fe22de14af11347d09eb60797b895776d8b086da810146557c2b7cc005e11a8492635b41749ddc0426f8753b314f21bfd5cdb38425864e7417ee2bb9861176fb8a2d3a54be38cf8e410f20eaf441e0415dfec5532c8b8488165ba428811e668fa14cdf83c69d1fa8c3f80357dd8b982a690f5ccb1ac0f08acba1e43933b035c84d6bf97c7aedff616386377e782c339ba95ece86456aae54292d90047f0a466bbd970e747c774e83fdfff32cabbba25782f18ace88d5c50da3b0ca736ef1cad968efb5e817d37b9c6bdb773468d54a14a2ca3f265ced43e14bf015f6bd88f53affdf5fd32d3e71ad3382bbe8443fd7fe1771fce8c205f68254737b3d9a078bb570cea1ee6356c70a48b5f4aab53c34a858abf91e3ea9641755489d71a6b5217de6a2041bf6593e468e76aa9df47b279a17a07e005caabc414156b152e480b14694ddd4a48756187f63ae6cff5d99b4f16dbbd1cf8600c7caa7fd6e17a73764ce8f74f8a10e55fd56dacbb3674c6cd7a786111c65696823630b688597d36a114cf2d5e3ef5df9feed0310b8af7a52e6319b3a38d373633e27c41dc843059caac78612039c31b38f4f7c9506cf0a8f9aa03a08073a8443eca6e94a1da15f205c02f243824db419f98736e7d7c327e4d1a09eb757afce83d0eb8a37d74c77bc9df20738c465e3a53571f61557383c81636e4716dc6dd7231ecfd9398440c94ab3eaed8cc7d5a378e04ca3e72af044ac5cc3ec6cafd0e3912ca2e23d1591533d1e8c3469ddd4c80458730501647f5dc4a66e48e5f3214ff9f1101b0162fa5d34967994acf2dd6fd9f2e787f10740292db0329b7578b3e801bf41a9f69db91f6a2fdc95ac370ef1890410bd9d705ec645325bc76ca42949c795e1ddb4ea9c790851fe501d5698899eeed1808ed1f064b03131a46615523193f13721ef7d03fab3f976dae02a42a633f91b501ab8c8bc52f3b183888c8e74468833434ab89c81ddde2174f47f32326068e0e40b49b3f6d49896702384d53ce1fb5ae494b7857db25023b7bdb506b72f59e4c04e7365ffdcdf92cdba9e3b0ae3f47f2dd9c6e2a6b3a0941db2c9f8c28f8853de85ef74ef6280b2258657ae8a6b7a8c4c662df22430c686b0c344eb771fe65d99dc8df6d90f0eddf9fbdd4a212eb3e49c62b62ce2219f7c78c4735294bd9783dcb6540c75b00861c4751f47b79cf325617864b7796f268a4ec28fd051ab3ccea4f2f207dac59ea7480d59bfeb9e42c0c3da7e95b40f42f82dcedc114819b7f3697de8276ff24f7e360b75ed6abbb26643ae1b374d2f51db9d1b1ccc6b7c87dbccbe2b26c4321e4461b7f8d4dc9c21222edef678563642c4514e7e7fc7cd90977bab7716ecf91d96f93f90a5790b98b8dc8decde963ee6d556109c3a377d1ac12200f589200fef3e9952ed68dd74250f774f3e4dce7db6a9777672bcf8c3ac013ae08a42e75ef9e895fcbbec50a38c6c32cea9092e56bb6ea511bb30a4bac01a0510b9dc505c9e50e611d2d2c768c77cd71319d17e7e1e1788bc3e111f5d126a69973583228189f21e17d9d5935541d4139411382686e318238746876dc8a45e55b26faf476f38540e950de75b0e10e4c1dbb4a51ffe0b2a6e816857837267c331dd551daa16148cef32d158b9c6f123cdbd6930180c5b974a225ff9a545ea8c54fe7ec9d035ebfbaa839b33aa26225f5718efa518be4beacc6b309a3157d2d0233234d3aad02be36e8eb10fbc12db4eb064fc052a7f7b818c10cc9ff0a3e932f5a6119250bc1ff0562cc4065c7970d859c68907813646c0ecc467898cd58500a13b74d91b8c26e776f43c5d7f92180b4b72ea83ff8ce402087975ad0661cfc982cda6b4887d600c6a019cd0b52ead9afb02ea4ef5a2595e57f89ed182e46a204f893ae2b960d455cce7dba1c08092827c02f39095bdb3aa52e34af51719db8072a94000967070e39619991fe70d609e058e1ba73093162ba390016873d0b2a845f81a0f2e8c68e3afa399b8c2de0d7987bce64584e9d54ddc44e4af5a4826bec130f5b6dde23181459d4bc0ef8bee08243ab16354e560ee6bdb1c91b6294aaed1802f604da5ea77659daf386eaada7aefd755eb47bc5b9acd3d5cfccec4e0d1ed7181eec2fd0853fc5ae31ec96135330fc0baba8a21a8fda49bf258bbce8e52c2a3b19a6d83b7ffb5de3019328a323a1f6df66b46be29158b03e52a306bb9b5fde878dfad5020a0aca1fc63eba00cebf0b8892f22244e136afc4623de6b3072eec7d219df210db779030181a07c7ebf582b5d7c0dfae74bd3d256ec89086886f30ba7ac2281ac26bc6f1afd93d6726419b5f879b4135a414821d44a8d97014b01ca8772f098acc3009c913064cc3c62477c4ed2e102e657c51f8ea4c807fbaaf236c41fe4d653ecfba3ca95699a75293dba7cc9313195916187af030366e9222fcc7a4ba92c59b84baad47f5b6a1ebfc8d9c90332cd0c966c3d1165e4eb5c36423427c6209843476d61042c512f1e1ebceedcfe70e75e69df181eb7337baf193f8ba874b8ea9cc711d6572f5ff625875464572298cadd719d51ec308546ef91972840ab8f8130e7b7bae7a2400d4c7304269e39f53b6eb13f7895353133b07bc811cee5e01a9ff9b184c181f83ffe074eb63effac5d1b4d623953576edaa313614daf89d1007abb65e28ef99876f1a4849d2b5757cb649b3e4d8cc639e36bd64996aab56643ece4fe1f44969d938fc3e2169d444ff1ec515fc4ca44917e698312309c9095b9476dddfe83aa2eff898e51e181cd1735323bffe47657a78f011917f7d9e21ed3815bf24afa62cd4c6806ba51e34721d7457279fbf7929afe3cf3aba4c42784583f17e13ce8a49572b394080576fd64799e59554593baac5a34357a984e558ba4e32c06a45a4882ea9fab05ab62200b9620944a550551485688abac91e180b265a708fc4d2a366dbd13ef0989e246e8a9252919e6655e9a0f4e97de67e10d845bb8bbb0ba62855d897ebdd915677e8ab6916720bfe2a6f3f14af440d45d08295aa015ccbc68e6d4ae0e131247ded090ed9e2c2327fe2d8b48c37d0161047bb3c563e8a69231926afd09f1a17ff2cd9c185e00356112d450a6983380f1324dd46f5c261051ecf61875a80f0951dcd8d00f20f7dd9f1092bdee88f8b78562cd09872235601f41ace8baba0bf2e7e15f68c2ea77ca54fa87380f3b0e1e06449a4c953227ab7c2de41010529ac0894b15975e7a01fba5c13d5fb296a6f5548c857fb5ebab1d0d991be4d231040dd7f58ef94a674dd3413af29054d570b5e1bbf182e4e7934dafe614aa068e1cb5c739835e93d5e75df6b8355673c924f045561a9d227bd768182d71ae3b9f0512e13b1debb31072687b09abeb3dfa008a08acf47563da0bf1c7b07e8b859de622850f7003f500e11e7c4dae614411cbb7be7c46331675f7fd88eef885b6d896a5cf808c198f779ea95e9964fa84173ecb9a10defb7f63fbd95d190ea1aea81e368302bdb2b4fcb6d928c9e44d3f6f14f03bdbbc9c44bad6dc6a449722c25c197092c62a0af1e10b9b14f6d3a8466a0d6f54f3c0c203de4dd9c5ce521fe680fbb5b9c9a8764dbf88a0978e716b25890312b290d6fc08d4648310ab45adabd9bd4388f51c7565e0cff00551cf3a743d6e3020fcb0d6d1ea3768bbb22555d1c22038472a21338fbce066d522565d8fcefbc1f722aaf5cd3b0491ca4ec8b9a48fa26251f549620220699705eb27af8511c32c10a0a6d9bec6287d2b70c40bc229f8a1af8f0b72bf7bbb20864468aed4556768d255d84b311e3c77ad4eba031fd030c1375fa9f5db6bbf53864c6820804febfc55ff85b1128e3b367db58e2826ff0db2b9b6b6eb104b1e09f76140e2a2d5435d000291881c61fb8de90eea7adc8bc3e835e30bfc770226694056e2860229b2ea6bf7ab607de28e2c5e9307f1aea50886b616464fd9428d34e64d0069703a822b96ae45ee766f7f63822400496678043eb7d5904ceb3ce4ccd8df4cd2156ac3ad4a24214d098fab7537e9249fd77e2f32a3b09dd64790ed70ac92da95ca0db1206bf1503dbcfabfeb1a294b4cb49b477fcab42296a436eb7e656af12bc6c02b1f18fe298a71fa0067a8f25d9fe2305a055d865aa17d1636e33fc4f08d20a51fed09fd52c03b46d737f42a5f020073db4cbffaf5541ef8eb292c90e4533162885d3ecf906d1cf69c0d9e0c11f6b0d9399fd1a43ade347bd27bac94a2bcd8a6731acb69e9914ee492aaed2155b32fdb9030ac5ca31713d739b297e1ae73fe8232b61a6d39c57132fe6f2be569a7f57643a0fc139cc2bdb3f11c26af10bf1a5ed4f9db15b8b0092206cd47eeef353fe1d7320934ceb9bc97d121f6b16223346e47bbef2614596b0b5e3959d2077c12e97ab727595faffc98139299d624293ae0eb6e1a9b0ecda6ee302e4d6dcffbbf94f5e77bc2dad89ac766e7f492dd461ee70e17957f9c71b6adee77ac8dde119a983f070aebfc49428034a092d2b13a3bf9602b5ed507c016d386a57769423e38dca406cb79d7640388b01990f02fb682d9f211df0b793cf5d8a20b2a74d9b913d964c24928fbe9f0f6b5a000fbd30cb9fc6c0614c12362b3d1e05d2855b6269310f42a61401c04c79d50793b11936936286083b6ed18ff354f92d5a9cd9302673b2956f482a20a193c49fd10df7254d6aedfa7056467a7b8e0356e27d9789508213c2fa08743ff44e8cf800d0f70a70291c9ab1778b7ea4820eef75f83d4541e3f0f394def3664d92d4fbb3263ba239bf6058d3ee59f4457d8e95b1e1d119eb95a37677352746bb17c45c6035208e0546a96e009bac5f7018990acc8843e4360b38035b7dbcf969f0c966cbfcdec33da9d97b62725ff4894a16d26f0cb9f888c2951c87300f41b6ca24474f8c23586cc529a2850d3eec99c008a35bfd4d43d69c11cad502465eee2e2bcb3a1f3c63bb18f67ebb977eed7cc5b1d430d0f22b15fa442fbef24270a3887d6952d512be2e958df6d1fd3eeb5175e3843292c7d1edcba460536ced99437283c8a8db4c183ddf336516a600c26fb0dc0fa159f82e9c516535d3d18ff038b365842178e232e75af85c4631a62b5002235ca92914fbb9b85d3016ebe155e7287bd7415c90374ff79197b6ada9d82f171a020e8808267dd864eea4280ed1edba059888de58fe2cec0f286c4f73144a1b7d262908787878d50f59dcca3ecbe2d3ddb681deb3f2a259b5e468d3b8098f3082b92974d3590eb00d17887650943c99a5e1794a9662df8e7cb2d19461e50fa25b1979bdaa6b9e31b343fc8c26142485d5ff241fa98123241bbc7f1566f8aa598b019d28c724aa533e27a0a25a325f553045682cfbbb25d96776a6fe121004bc6f2da332e7c23ac99af7c154f11f2a22eaf898e10b47c3e3b0833f7495a02a96ee517993c5b85223a69c0530ac644447a7abe66f8e063c8f5b4267b4bb1a8e31329c20e5c233aeab72de758cb432fdc03760ed7776f6153c58835f6063be40cf75ff85156264b4b3ea1a4973fd406c67679a276f81c98b0ce8a443fd056a68a4338b11142b31697ed51f7b6b97215a95a163345556d9eed817529d880ef39db1e1156a245893b03d6c34d1e54b066ce5f697a9f3ae280eadc12f745ba542e91860002109cd9f40a7287a23d24e323877d702ad39fd797ed7aecd70489f1ebd510f5b30aa4b6f6ffdf82a27a224988aec26956cde762469b9eafed2412474bf01a1bde31004595a8a99db5d966b9cf7b91a6b51f2ca72b2b4d1a5faa348927f7087965342677e807ee530b606afb9e8d102f879989602ed67652de9ee92ab1fb01cb90bd8ed268bbd64f82f4fbb7d41d1252d5cf04e8d6b6749bd9eae291e5712d224c774cc22a4b226eb0c56b13ba3742ec161aa9aa91b573fa1743515d7da944f69d28e1422f3ae5671c27905f966edfe3504e158d70647ad00c05da4a179cc2620b5833c24110336f60f2cbb5102a2d0f3343ad362537e38c214a4912a70ca0634a4f5f35bed7c872d098aaa77b5fbefa0b60187e7ddbfa42da10369fbfa9898e6c7980b15075c5fd7c1c2aa0bc866e492f76bd7e855cbcc9f8e6feecf723c06a928e34fb0d4d42581f4d65ea1914ba384ff700a2c6f507f2f1c42778c9664957532e6dfa963301a41dc5c0625ef2d2078557975dbe43f775f9e6bee3e99a6f169ae900e579ed25e9136d17e1defcf72d744e5b2decb916733699ba67c9177f8794faae2448e4331b0bcb401e4fc9970d6e7edc07389c611a33463f77b97268530d420159a4b7c64a2ad7883c66ae221a334a34a0187fa012b91741610f19aa8b196e09bdc46d3e7c554b4024c4ee9c2a899de7c47e7bf6a66c6f163632ec4065058662b70cda9c8252ba727514c127692a364a34afc0c11c2d1da76e197cf38b4a98bba81e7fbcbbd93aba83ae85eb9acf43316cd9b992d1cf932346020b38241d36c84388d978f76a0ebf149e66aa9ccc313473806b8e76631710e5849371e2194529fd52df1882887bb2e1d33ecab356aa3602c247b0261865253636d0275a80d589860d80e8f727ba1950beeacbad4bb49fd6332b3fc1c44dbb6b0d221567d5caa9d313ea4ac86b15665211169901aeabf5756a1e3ab5dbf1d6d0402d50e18b43dccdb973074a02fe476b63e403363cdea7004c6db97bc3384ca2632a0c3102b1ced298d7dde11558a56d278bb13f2773267f4d8827556c6763601e5dee109469225af13dcab2814ac59fa4f0fae973f10414803e4f9ca8bc5607d349583b972ee2229f7505d0cf577bcdfb32773377b1ebabc2bb0309f1f60ddb8a386acbdb56cea494d6cc1cae6f3f87475305a146e55ca70585882bb83d715c93a24bc0298318387c7550b4cd2fed0fa9344404780a4ee547b1ca0bdf6068413200ceff546c8f44af3900252572c03bf7a139733728eb5196062dabac936e0b03d2addf3afd2dd83e405a488afb66dfc9eae7a2cbe86b8ae89c9067d407f6226485a9bc25551d657833ed3c5b26ef003ba1991b7557e3e653aae0dc5889cfb8cbcd0fdcca46e3b896c5961ab8d556416ff4b5d9658a5455061284508e6cde5cb501ba32b522425b38421369e5a102120be8ff8178b0ea5152e6c3daafa00aa25417dc980de278b5e4e09657b68b57a2306847a19c66cc98820cde9e0e04ffb95569907c89cfa9b96bd9c42089b34df1d3f700b3de93596c601cd17c0c575412d66e03943b4a1b58ca95b903eb9cc6d26621ada17b26005a1cf6f2d929bb6bc0a0ed2c788fd90cf1780f4689453d279a450a233038fb6a9b84c074b56ff7a58e481f2068eed037b8d54254ade843615e06c1469bb4335b19dd7f971a708de89687e89cee165a9dbbdae50c05b144ccac7ba44d26cffd93a8a151e1f1d0353ea461cf9ea5bb3eb90107b7cd028e667109ebc757d0186fd650d272274fee9cefe830f2e4b48a11d6aac6a18c0c07ec31f64825129efaa6e2b0f902ca615e44d9c6e4bfb1bec8886de7bfd58118c3623aa8707d4697487328a7bd65571fe8534ca90a660713ae3a53704b8194fa7dfd95cbebf26ee97c1c58220f9b86b287a31bd95b0cbe5092f624c5e557f04da5fb3791cbe2889d754cd870ae5c572cba5efb300d5c295150238cb6b271b3cf447800e364dcd4b7487eba20585e0ec89146220ef5f3070511a587e701ec32de246cf2cda2f3af494f50c8f022d1ae4f8b267a50b16a89750f579d50e752469961671df059ffb9ed8dc4bd9a94cc9d08247ff2737f7072a0cf4451a2f6169211a67cdc7b1bdfe617830d9b35d487194e02e4c7b407825f7de98250ca0897700db4bfcffc77b2a7e3493ae3a37998d143a5eeb7d4c4606b4d3e92ba84053b074f16fac54ea8be3ddc1863b8a30ffed26c925b8e4cfe6ed56f23cbb23f1621b4060d475dd22e0eb9b75f0a01f5958abe4f6dee4411b0e8336c60f389065d510015dd0a3663e9df46b3db598f7a5bc6b526bf78c6f1228b3b64f1227e12d709c780a01ba79eb543da09fc36ca6038f30f2ce0d340521ad09b6989c78b1478eab2c79f4dcb72fb0e2eed776b9399b3ea4ff037f96497ebd4135ffeeae4ad1ec1d14a3fabb1174366ca8cc4e3ca67bfc3e13b2376b2e1048c39f08f4e1d00bd3cfb389001d65351b882054c651fdb4222a0caf13590c89ea9a036639251debc016767b70a64bcbdc3b5f0ff4d9b4d00a5b8af75fcdf71fd2c45b386557103beb5b6cb61d68cefc236ea580ff1904c1c42d2a07766e9fc7d61e48c87c95100d5db3c618c176ce48c7a16d9bacb107cbffabf2bce2139f8049e2ac3dfe1f98fcb642bf28d1688a79a78622cd1f8da9f1ad55bb26bf12ad272942e5a7540956f9b955687299b4adeeb577ee55b72f1234c85e5293c8694bb97b5355a96a1665bad8aaf8097dfbecce83825c9be00d5ac407d4ccd0d0368f0f134ac947c32ff37e3ca5f27076ef16b7615bbc42ef0e5cb6121890a32723b70064043e465a51795524ab2b284a4b8e8f2765861c9157f562f89fca2654a6c91388e6fa9ffe4402a88a4727532a6553d3d5e0d155f518aae7c0c165e42de5feb8b9b682f748d27036ecd5f7402d037903ec673b46ab1ad2d2085aca2d851164e43f81ffa9acdb0bc9f9e994bafe03595f2e79d206e6eef10c9fbdc16f408286ea53c0049fedfeb08a1d3102e6a6da2ae8650dcddb811c6cf47945d70f0b9ffc1575eb10c8a69cc9acd5be8a6eb0416e7e0c67983734f5f8cb7df6206c1e4a2b403d2ff074d960647ddec1857fb61a29182efaf7f47a9a9f2bbbfef437220c91c95a3fd2add993d6d9e24c27be3ac6329b24bb74674ce4a70fa0b849d6132e8aef614b3156e292afd7db632e1bd3fba2a6d162722e9422bcec2606545fd560fdab0d77fbde1e27bb1293bb7201550ec40305c0fbcaa965fc7c66d52e65f4ffe3c77ddc3b4a9ffbc1873427f0268eeac9760bec4efa5690d77dd03d51b8980473d5ace977e7fcab9f82dc00ea650ec03e3bc91c6ea0f39d16bedf35e7fd4a361f59a03444deb6aecb349a3a443c48e961fda65ee16b87f340d895a9c8ee8e5fdde42aaf5c5fb067805c3017b0151043454fac5590c8c5a5c7529d9afa1e727ff83488b1e697828ffdf46df6964c56e83b93a420964a95a052e1400d0e64f156a904f6db3a46d3aab4215600766674dad7754e79fd28c60f4e19055a4c83cb710b2bfd1e260ff4f9f6b236979844b4ad9b3c38282d1a45b594d2a3ed13aeb4c7b188d4c2059aa562f0212bd575e7ce0cd1237fee1fd7b0cbcf8c97fac1b5c94aa3480ddd3d5ae8bfde7e614911f0eb6d70e43322ea8d95d26e722f4b04a29917b4c32a8ec6a2516592d34f0b797cfdf139faa9106a21eb1db98e731506d6e2e028ad686bdb2cdb58b204fec28f832866668b0f2f8cf607cd9e58150876928f5edb6d4458e7aaf7df2271b018b9fbb6c60ce3703b42b124196cbc652c957737c2359c80e0181926c64706e726337677131796971
+{
+"spider": "./spider.jar;md5;‎0649b0a83697871d5acfa4e78c33f905‎‎",
+"wallpaper": "https://深色壁纸.xxooo.cf/",
+"logo": "http://w.junce.dpdns.org/fm.gif",
+"sites": [
+    {
+      "key": "豆瓣",
+      "name": "🐼┃QQ频道：肥猫宝贝┃",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0
+    },
+    {
+      "key": "豆瓣预告",
+      "name": "🐼┃豆瓣┃预告",
+      "type": 3,
+      "api": "csp_YGP",
+      "playerType": 2,
+      "searchable": 0
+    },
+    {
+      "key": "config",
+      "name": "🐼┃配置┃中心",
+      "type": 3,
+      "api": "csp_Config",
+      "playerType": 2
+    },
+    {
+      "key": "PanMarket",
+      "name": "🐼┃网盘┃应用",
+      "type": 3,
+      "api": "csp_PanMarket",
+      "searchable": 0,
+      "style": {
+        "type": "list"
+      },
+      "ext": {
+        "categories": [
+          {
+            "name": "肥猫本地包",
+            "url": "https://pan.quark.cn/s/3b4132a01b9e"
+          },
+          {
+            "name": "Fongmi影视",
+            "url": "https://pan.quark.cn/s/7129866d8655"
+          },
+          {
+            "name": "OK影视",
+            "url": "https://pan.quark.cn/s/cc286c991136"
+          },
+          {
+            "name": "Kazumi",
+            "url": "https://pan.quark.cn/s/e77ca870e15e"
+          },
+          {
+            "name": "LxMusic",
+            "url": "https://pan.quark.cn/s/c24085164146"
+          }
+        ]
+      }
+    },
+    {
+      "key": "alllive",
+      "name": "🎮┃游戏┃直播",
+      "type": 3,
+      "api": "csp_Alllive",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "timeout": 20,
+      "playerType": 2,
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "game"
+    },
+    {
+      "key": "csp_FeiMaoUC",
+      "name": "⚡┃闪电┃优汐",
+      "type": 3,
+      "api": "csp_Duopan",
+      "filterable": 1,
+      "timeout": 30,
+      "ext": {
+        "site_urls": [
+          "http://sd.sduc.live/",
+          "http://go.sduc.live/",
+          "http://sd.sduc.store/",
+          "http://go.sduc.store/"
+        ],
+        "threadinfo": {
+          "chunksize": 512,
+          "threads": 16
+        },
+        "url_key": "FeiMaoUC"
+      }
+    },
+    {
+      "key": "csp_Duopan",
+      "name": "🖍︎┃蜡笔┃影视",
+      "type": 3,
+      "api": "csp_Duopan",
+      "filterable": 1,
+      "ext": {
+        "site_urls": [
+          "http://xiaocge.fun",
+          "http://feimo.fun",
+          "http://www.labi88.sbs",
+          "http://fmao.site",
+          "http://fmao.shop",
+          "http://xiaocgege.shop",
+          "http://www.xiaocgege.shop"
+        ],
+        "threadinfo": {
+          "chunksize": 512,
+          "threads": 16
+        },
+        "url_key": "Duopan2"
+      }
+    },
+    {
+      "key": "潮流",
+      "name": "🏜┃潮流┃APP",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "ext": "http://v.rbotv.cn"
+    },
+    {
+      "key": "肥猫",
+      "name": "🐼┃肥猫┃APP",
+      "type": 3,
+      "api": "csp_AppQi",
+      "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69"
+    },
+    {
+      "key": "干饭",
+      "name": "🍚┃干饭┃APP",
+      "type": 3,
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "小苹果",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.juechufsh.android.xpg1",
+        "host": "",
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "version": "1.0.0.3",
+        "decrypt": "0"
+      }
+    },
+    {
+      "key": "光盘",
+      "name": "📀┃光盘┃APP",
+      "type": 3,
+      "api": "csp_AppQi",
+      "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK"
+    },
+    {
+      "key": "行动",
+      "name": "😌┃行动┃APP",
+      "type": 3,
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "华谊",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.lxf.sncgtzxyx",
+        "host": "",
+        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
+        "version": "6.0.0.1",
+        "decrypt": "1"
+      }
+    },
+    {
+      "key": "再来",
+      "name": "✌️┃再来┃APP",
+      "type": 3,
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "电影天堂",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.dytiantang.one",
+        "host": "",
+        "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
+        "version": "3.0.0.7",
+        "decrypt": "0"
+      }
+    },
+    {
+      "key": "一碗",
+      "name": "🥣┃一碗┃APP",
+      "type": 3,
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "橘汁",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "OW1WBLFZCLJ0WTNJQMRSZ2DYSGNBPT0=",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.mxj.wylcjbxyx",
+        "host": "",
+        "site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
+        "version": "3.0.2.4",
+        "decrypt": "1"
+      }
+    },
+    {
+      "key": "韩圈",
+      "name": "⭕┃韩圈 ┃APP",
+      "type": 3,
+      "api": "csp_Hxq"
+    },
+    {
+      "key": "一起",
+      "name": "👀┃一起┃APP",
+      "type": 3,
+      "api": "csp_AppYQK",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "咕噜",
+      "name": "🕊┃︎咕噜┃APP",
+      "type": 3,
+      "api": "csp_Gulu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "csp_Tvyb",
+      "name": "🌤︎️┃云播┃影视",
+      "type": 3,
+      "api": "csp_Tvyb"
+    },
+    {
+      "key": "白天鹅",
+      "name": "🦆┃天鹅┃APP",
+      "type": 3,
+      "api": "csp_AppTe"
+    },
+    {
+      "key": "csp_Jpys",
+      "name": "🥇️┃金牌┃影视",
+      "type": 3,
+      "api": "csp_Jpys",
+      "ext": "https://m.vv3nwjk.com"
+    },
+    {
+      "key": "荐片",
+      "name": "🎬┃荐片┃影视",
+      "api": "csp_Jianpian",
+      "type": 3,
+      "playerType": "2",
+      "ext": "https://api.ztcgi.com"
+    },
+    {
+      "key": "csp_SaoHuo",
+      "name": "🔥┃火火┃影视",
+      "type": 3,
+      "api": "csp_SaoHuo",
+      "playerType": 2,
+      "ext": "https://shdy5.us"
+    },
+    {
+      "key": "csp_Gz360",
+      "name": "🍉┃瓜子┃影视",
+      "type": 3,
+      "api": "csp_Gz360",
+      "playerType": 2
+    },
+    {
+      "key": "厂长",
+      "name": "🏭┃厂长┃影视",
+      "type": 3,
+      "playerType": "2",
+      "api": "csp_Czsapp",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.4kcz.com"
+    },
+    {
+      "key": "csp_SP360",
+      "name": "📺┃360┃官源",
+      "type": 3,
+      "api": "csp_SP360"
+    },
+    {
+      "key": "csp_Bili",
+      "name": "🅱┃️哔哩┃合集",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      }
+    },
+    {
+      "key": "csp_Dm84",
+      "name": "🤣┃动漫┃巴士",
+      "type": 3,
+      "playerType": "2",
+      "api": "csp_Dm84",
+      "ext": "https://dm84.net"
+    },
+    {
+      "key": "方舟",
+      "name": "🐷┃方舟┃动漫",
+      "type": 3,
+      "api": "csp_AppGet",
+      "ext": "https://www.cyfz.top|e72cdfd629e8895d"
+    },
+    {
+      "key": "番薯",
+      "name": "🍠┃番薯┃动漫",
+      "type": 3,
+      "api": "csp_AppGet",
+      "ext": "https://app.omofun1.top|66dc309cbeeca454"
+    },
+    {
+      "key": "csp_FirstAid",
+      "name": "🚑┃急救┃教学",
+      "type": 3,
+      "api": "csp_FirstAid",
+      "searchable": 0,
+      "quickSearch": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 3.8
+      },
+      "gridview": "0-0-4.1"
+    },
+    {
+      "key": "csp_Music",
+      "name": "🎤世纪┃音乐",
+      "type": 3,
+      "api": "csp_Music",
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": " http://www.yyugg.com|play "
+    },
+    {
+      "key": "酷狗",
+      "name": "🐾┃酷狗┃音乐",
+      "type": 3,
+      "api": "csp_Kugou",
+      "playerType": 2,
+      "ext": {
+        "classes": [
+          {
+            "type_name": "酷狗",
+            "type_id": "kugou"
+          }
+        ]
+      }
+    },
+    {
+      "key": "MTV",
+      "name": "🎧┃明星┃MV",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      }
+    },
+    {
+      "key": "看球",
+      "name": "⚾┃看球┃直播",
+      "type": 3,
+      "api": "csp_Kanqiu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "gridview": 3,
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "瓜子",
+      "name": "🏀┃瓜子┃体育",
+      "type": 3,
+      "api": "csp_GuaziTY",
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "timeout": 12,
+      "order_num": 0,
+      "changeable": 0
+    },
+    {
+      "key": "米搜",
+      "name": "🌖┃米搜┃网盘",
+      "type": 3,
+      "api": "csp_MiSou",
+      "ext": "http://127.0.0.1:9978/file/fatcat/kk.txt"
+    },
+    {
+      "key": "csp_PanSearch",
+      "name": "🚃┃盘搜┃网盘",
+      "type": 3,
+      "api": "csp_PanSearch",
+      "ext": "http://127.0.0.1:9978/file/fatcat/token.txt"
+    },
+    {
+      "key": "儿童",
+      "name": "📚┃儿童┃启蒙",
+      "type": 3,
+      "api": "./api/drpy2.min.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "ext": "./js/兔小贝.js"
+    },
+    {
+      "key": "csp_少儿",
+      "name": "📚┃少儿┃教育",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/1903b-eb0f1675-2437-4e72-bcf0-427b1626d79fnull",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      }
+    },
+    {
+      "key": "csp_小学",
+      "name": "📚┃小学┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/a1140-144855fe-3eaa-44f3-b689-6812c233de54null",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      }
+    },
+    {
+      "key": "csp_初中",
+      "name": "📚┃初中┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/ba156-73e16cad-8257-4f33-b8c0-e051e72e546dnull",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      }
+    },
+    {
+      "key": "csp_高中",
+      "name": "📚┃高中┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/e44b3-4a82ab48-e014-49b2-bb66-ee5207e8f195null",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      }
+    },
+    {
+      "key": "push_agent",
+      "name": "QQ频道：肥猫宝贝",
+      "type": 3,
+      "api": "csp_Push",
+      "playerType": "1",
+      "searchable": 0,
+      "ext": ".json/txt/ken.txt"
+    }
+  ],
+"parses": [
+    {
+      "name": "Json聚合",
+      "type": 3,
+      "url": "Demo"
+    },
+    {
+      "name": "Web聚合",
+      "type": 3,
+      "url": "Web"
+    },
+    {
+      "name": "qiyi[官源]",
+      "type": 1,
+      "url": "http://39.104.230.177:1122/lxjx/myyk.php?url="
+    },
+    {
+      "name": "肥猫最可爱",
+      "type": 1,
+      "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/jx.php?id=2&url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "tucheng",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "tnmb",
+          "seven",
+          "yzm",
+          "aliyun",
+          "RJuMao",
+          "bilibili",
+          "1905",
+          "xinvip",
+          "XAL",
+          "qiqi",
+          "XALS",
+          "YuMi-vip"
+        ]
+      }
+    }
+  ],
+"lives": [
+    {
+      "name": "Gather「果」",
+      "type": 3,
+      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "epg": "https://material.1989.click/epg.xml.gz",
+      "ua": "okhttp/3.8.1",
+      "timeout": 10,
+      "playerType": 2
+    }
+  ]
+}
